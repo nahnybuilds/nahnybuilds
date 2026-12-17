@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @nahnybuilds
-- 👀 I’m interested in ...building consumertech products
+- 👀 I’m interested in ...building consumertech products (b2b if I like it)
 - 🌱 I’m currently learning ...ai automations for building fullstack websites and mobile apps
 - 💞️ I’m looking to collaborate on ...code
-- 📫 How to reach me ...nahnybuilds@gmail.com  @nahnytod.bsky.social
+- 📫 How to reach me ...nahnybuilds@gmail.com X:@nahnytod @nahnytod.bsky.social
 - 😄 Pronouns: ... she/her
 - ⚡ Fun fact: ...I'm everywhere all at once
 
